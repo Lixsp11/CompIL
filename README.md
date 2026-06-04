@@ -1,19 +1,18 @@
-<div align="center">
-<h1>Composition-Incremental Learning for Compositional Generalization</h1>
+# Composition-Incremental Learning for Compositional Generalization
 
-</div>
+This repo contains the dataset download and processing code used in
 
-This repo contains the benchmarks used in
-
-> [**Composition-Incremental Learning for Compositional Generalization**](https://arxiv.org/abs/2511.09082)
+> [**Composition-Incremental Learning for Compositional Generalization**](https://arxiv.org/abs/)
 >
-> Zhen Li, Yuwei Wu, Chenchen Jing, Che Sun, Chuanhao Li, Yunde Jia
+> Zhen Li, Chenchen Jing, Chuanhao Li, Che Sun, Yuwei Wu, Yunde Jia
 >
 > Beijing Institute of Technology
 
-## 📦 Checklist
+## 🔥 Update
 
-- [ ] Release the proposed benchmarks MIT-States-CompIL and C-GQA-CompIL.
+- [2026.06.04] We have released our benchmarks MIT-States-CompIL and C-GQA-CompIL.
+
+
 
 ## 📖 Citation
 
